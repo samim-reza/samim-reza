@@ -31,8 +31,8 @@
 ## Education
 
 - **B.Sc. in Computer Science and Engineering** — Green University of Bangladesh (2022–2025) · CGPA 3.80/4.00
-- **Higher Secondary Certificate (HSC)** — Government Bangabandhu College (2017–2019) · GPA 4.75/5.00
-- **Secondary School Certificate (SSC)** — S. M. Model Govt. High School (2012–2017) · GPA 5.00/5.00
+- **Higher Secondary Certificate (HSC)** — Government Bangabandhu College (2017–2019)
+- **Secondary School Certificate (SSC)** — S. M. Model Govt. High School (2012–2017)
 
 ## Work Experience
 
@@ -82,13 +82,6 @@
 - **TrueDoc** — Document attestation SaaS for Bangladesh: QR verification, role-based access (citizen/verifier/org), JWT auth, BDT payments (Django, React, DRF, PostgreSQL). [[Code](https://github.com/samim-reza/TrueDoc)]
 - **GoUp** — Lead Ads automation: syncs Meta pages/forms via API and webhooks, triggers SMS follow-ups with Celery & Redis (Django, Twilio). [[Code](https://github.com/samim-reza/GoUp)]
 - **WeCare** — Offline-first PWA for rural healthcare with AI-assisted triage (FastAPI, Ollama/Qwen3-VL, MySQL). [[Code](https://github.com/samim-reza/FutureBuilders2025_GreenU_Tensors)]
-- **Mazaya Invoice Generator** — Bilingual (English/Arabic) Saudi tax invoices with ZATCA QR codes and A4 PDF export (Next.js). [[Code](https://github.com/samim-reza/InvoiceGenerate)]
-- **Hourly** — Freelancer time tracker with proof of work: Electron + Next.js + Supabase. [[Code](https://github.com/samim-reza/Hourly)]
-- **ABID AK Expense Portal** — Expense, VAT, payroll, invoices, and audit log. [[Code](https://github.com/samim-reza/ABID_AK)]
-- **CoWork** — Coworking-space booking REST API from an ICT Fest hackathon. [[Code](https://github.com/samim-reza/ICT_Fest_Hackathon_Preliminary)]
-- **Cirrhosis Outcome Prediction** — Ensemble classifier over 55 engineered features (XGBoost, LightGBM, CatBoost), 14.5% accuracy gain — BAIC 2025
-- **Hasib Academic System** — Bangla school system for admissions, attendance, notices, teacher accounts and finance, with PDF export (Django, PostgreSQL). [[Live](https://hasibislamicacademy.github.io/) | [Code](https://github.com/samim-reza/Hasib_School)]
-- **Union Ledger** — Collaborative finance with consensus voting for deposits, loans, and investments. [[Live](https://samim-reza.github.io/union) | [Code](https://github.com/samim-reza/union)]
 - **Mars Rover** — ROS-based autonomous navigation, computer vision, and telemetry. [[Code](https://github.com/samim-reza/Rover-robot)]
 
 ## Open Source
@@ -108,7 +101,7 @@
 
 ## Achievements
 
-- **Vice Chancellor's Award** for Academic Excellence
+- **Vice Chancellor's and Dean's Award** for Academic Excellence
 - **Champion**, Inter Dept Programming Contest 2024
 - **8th Position** in BUBT Artificial Intelligence Conquest (Kaggle)
 - **Medalist**, National IT Quiz Competition
